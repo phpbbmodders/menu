@@ -11,6 +11,16 @@ A simple dropdown navigation menu for your board; the links are edited by hand i
 - Collapses behind a **Menu** button on small screens.
 - No ACP settings: edit the links in `styles/all/template/event/overall_header_navbar_before.html`, then purge the board cache.
 
+## Screenshots
+
+<a href="docs/images/screenshots/menu-header.png"><img src="docs/images/screenshots/menu-header.png" alt="The menu bar above the navbar" width="640" height="111"></a>
+
+<a href="docs/images/screenshots/menu-submenu.png"><img src="docs/images/screenshots/menu-submenu.png" alt="The Downloads sub-menu open" width="640" height="118"></a>
+
+<a href="docs/images/screenshots/menu-phone-open.png"><img src="docs/images/screenshots/menu-phone-open.png" alt="The menu opened on a phone" width="380" height="578"></a>
+
+More, with captions: [all screenshots](docs/images/screenshots/README.md).
+
 ## Requirements
 
 - phpBB 3.3.19 or later
